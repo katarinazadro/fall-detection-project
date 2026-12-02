@@ -1,0 +1,15 @@
+# Originalni skup podataka
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Rezultati i privremene datoteke
+output/
+*.log
