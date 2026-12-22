@@ -12,4 +12,7 @@ venv/
 
 # Rezultati i privremene datoteke
 output/
-*.logdata/processed/
+*.log
+
+# Obrađeni podaci
+data/processed/

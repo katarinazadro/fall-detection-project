@@ -1,0 +1,6 @@
+Model,Prosjecno vrijeme (s),Standardna devijacija (s)
+Logistic Regression - Optimizirani,0.10434789657592773,0.0058308340425091915
+Logistic Regression - Baseline,0.1175729751586914,0.03124063863075631
+Random Forest - Baseline,0.5288617134094238,0.015392647823720707
+Random Forest - Optimizirani,4.151555919647217,0.06863759750222244
+Gradient Boosting - Baseline,7.367489814758301,0.15727744299149768

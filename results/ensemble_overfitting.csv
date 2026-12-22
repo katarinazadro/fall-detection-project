@@ -1,0 +1,4 @@
+Model,Trening F1,Validacija F1,Razlika (p.b.)
+Random Forest - Baseline,1.0,0.9000121890280471,9.998781097195286
+Random Forest - Optimizirani,0.9980432611516772,0.9036891250033466,9.435413614833054
+Gradient Boosting - Baseline,1.0,0.9129745262302121,8.702547376978787
